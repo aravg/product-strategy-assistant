@@ -1,6 +1,9 @@
 # Render website link
 https://product-strategy-assistant-oh86.onrender.com/
 
+# Github repository link
+https://github.com/aravg/product-strategy-assistant
+
 # AI Product Strategy Assistant
 
 A multi-agent AI application that turns your raw business data into actionable product strategy. Upload sales data, market research, or customer feedback and get a full strategic analysis powered by 7 specialized AI agents — with an interactive dashboard, RAG-powered chat, and a downloadable PDF report.
@@ -134,9 +137,6 @@ python -m streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --se
 |-----|-------|
 | `OPENAI_API_KEY` | Your API key |
 | `OPENAI_BASE_URL` | Your API gateway URL |
-| `CHROMA_PERSIST_DIR` | `/tmp/chroma_db` |
-
-> **Note:** Render's filesystem is ephemeral. ChromaDB data resets on every redeploy. For persistent vector storage across deploys, consider a managed vector database.
 
 ---
 
@@ -157,5 +157,3 @@ The dashboard auto-detects and renders charts for these columns:
 | `Category` | Revenue by category pie chart |
 | `Product_Name` | Top products, return rate |
 | `Region` | Regional revenue chart |
-
-Missing columns are silently skipped — partial CSVs work fine.
