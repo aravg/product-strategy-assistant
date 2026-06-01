@@ -1,6 +1,15 @@
+# Render website link
+https://product-strategy-assistant-oh86.onrender.com/
+
 # AI Product Strategy Assistant
 
 A multi-agent AI application that turns your raw business data into actionable product strategy. Upload sales data, market research, or customer feedback and get a full strategic analysis powered by 7 specialized AI agents — with an interactive dashboard, RAG-powered chat, and a downloadable PDF report.
+
+---
+
+## Architecture
+
+![Architecture Diagram](architecture.png)
 
 ---
 
